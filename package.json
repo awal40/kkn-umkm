@@ -1,0 +1,14 @@
+{
+  "name": "umkm-desa-testing",
+  "version": "1.0.0",
+  "description": "Automated Test Suite (PHPUnit & Playwright) untuk UMKM Desa Bantarsari",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

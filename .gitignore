@@ -1,0 +1,17 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Local Composer
+composer.phar
+
+# Testing Artifacts
+/test-results/
+/playwright-report/
+/.phpunit.result.cache
+
+# OS / IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
